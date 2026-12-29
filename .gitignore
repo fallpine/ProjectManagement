@@ -2,6 +2,10 @@
 .DS_Store
 ._*
 
+# Windows 系统文件
+Thumbs.db
+Desktop.ini
+
 # Python 缓存与本地虚拟环境
 __pycache__/
 *.py[cod]
@@ -11,6 +15,9 @@ venv/
 
 # Node.js 本地依赖
 node_modules/
+
+# 看板生成时的临时文件
+*.tmp
 
 # 编辑器临时文件
 *.swp
